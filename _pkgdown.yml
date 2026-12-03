@@ -1,10 +1,16 @@
 
 url: https://github.com/openwashdata/waterconsumersurvey
 template:
+  bslib:
+    brand: _brand.yml
   bootstrap: 5
   includes:
     in_header: |
       <script defer data-domain="openwashdata.github.io" src="https://plausible.io/js/script.js"></script>
+  opengraph:
+    image:
+      src: https://raw.githubusercontent.com/openwashdata/brand/v1.1.0/assets/social-preview.png
+      alt: openwashdata, social preview image
 
 home:
   links:

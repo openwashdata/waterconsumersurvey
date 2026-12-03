@@ -23,10 +23,6 @@ data_in <- readr::read_csv("data-raw/water consumer survey.csv")
 #   clean_names()
 
 # Tidy data --------------------------------------------------------------------
-# Remove rows where the 'latitude' column contains NULL (NA) values
-data_in <- data_in %>%
-  filter(!is.na(latitude))
-
 
 # Function to check for non-UTF-8 characters in character columns
 check_utf8 <- function(df) {
@@ -66,8 +62,6 @@ data_in[] <- lapply(data_in, function(x) {
 check_utf8(data_in)
 
 waterconsumersurvey <- data_in
-
-
 
 # Export Data ------------------------------------------------------------------
 usethis::use_data(waterconsumersurvey, overwrite = TRUE)

@@ -7,3 +7,6 @@
 ^docs$
 ^pkgdown$
 ^CITATION\.cff$
+^\.github$
+^_brand\.yml$
+^logos$
