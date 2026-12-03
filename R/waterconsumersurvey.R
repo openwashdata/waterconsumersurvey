@@ -1,9 +1,10 @@
-#' Household Water Point Satisfaction Survey – Zomba & Mangochi District
-#' 
-#' This dataset captures information from a household survey conducted in Zomba District, Malawi, in September 2021. 
-#' The survey aimed to assess household water access, satisfaction with water services, and community-level water infrastructure 
+#' 2021 Household Water Point Satisfaction Survey – Zomba & Mangochi
+#'
+#' This dataset captures information from a household survey conducted in Zomba District, Malawi, in September 2021.
+#' The survey aimed to assess household water access, satisfaction with water services, and community-level water infrastructure
 #' conditions. Data was collected using GPS-enabled devices, allowing spatial mapping of responses.
-#' 
+#'
+#' @source The data set was taken from BASEflow, housed in mWater. data was cleaned and duplicates were removed
 #' @format A tibble with 423 rows and 29 variables
 #' \describe{
 #'   \item{submitted_on}{Date the survey response was submitted.}
