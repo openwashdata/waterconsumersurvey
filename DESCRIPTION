@@ -29,14 +29,12 @@ License: CC BY 4.0
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.3
-Depends: 
-    R (>= 3.5)
+Depends: R (>= 3.5)
 LazyData: true
 Language: en-GB
 Config/Needs/website: rmarkdown, brand.yml
 Date: 2025-07-16
-URL: https://github.com/openwashdata/waterconsumersurvey,
-    https://openwashdata.github.io/waterconsumersurvey
+URL: https://github.com/openwashdata/waterconsumersurvey,https://openwashdata.github.io/waterconsumersurvey
 BugReports: https://github.com/openwashdata/waterconsumersurvey/issues
 Config/washr/funding: This project was funded by the [Open Research Data Program of the ETH Board](https://ethrat.ch/en/eth-domain/open-research-data/).
 Config/washr/analytics-domain: openwashdata.github.io
@@ -50,3 +48,6 @@ Config/washr/community: This package is part of [openwashdata](https://openwashd
 Config/washr/parent-organizations: Global Health Engineering <https://ghe.ethz.ch/>; Institute of Design, Materials and Fabrication <https://ror.org/03zqk4w67>; ETH Zurich <https://ror.org/05a28rw58>
 Config/washr/version: 1.3.0.9000
 Config/washr/brand: v1.1.0
+X-schema.org-keywords: WASH, water access, water satisfaction, household survey, Malawi, Zomba, Mangochi
+X-schema.org-spatialCoverage: Zomba District, Malawi; Mangochi District, Malawi
+X-schema.org-temporalCoverage: 2021-09-20/2021-09-20
