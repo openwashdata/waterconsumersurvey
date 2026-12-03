@@ -3,7 +3,7 @@
 \docType{data}
 \name{waterconsumersurvey}
 \alias{waterconsumersurvey}
-\title{Household Water Point Satisfaction Survey – Zomba & Mangochi District}
+\title{2021 Household Water Point Satisfaction Survey – Zomba & Mangochi}
 \format{
 A tibble with 423 rows and 29 variables
 \describe{
@@ -37,6 +37,9 @@ A tibble with 423 rows and 29 variables
 \item{satisfaction_theft_protection}{Satisfaction with how the water point is protected from theft and vandalism.}
 \item{satisfaction_water_quality}{Satisfaction with the quality of the water (e.g., taste, color, smell).}
 }
+}
+\source{
+The data set was taken from BASEflow, housed in mWater. data was cleaned and duplicates were removed
 }
 \usage{
 waterconsumersurvey

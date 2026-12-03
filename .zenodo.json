@@ -1,0 +1,29 @@
+{
+  "title": "2021 Household Water Point Satisfaction Survey - Zomba & Mangochi",
+  "description": "<p>Provides household-level survey data on water access, reliability, and user satisfaction from Zomba and Mangochi Districts in Malawi. Collected in September 2021 using GPS-enabled devices, the dataset includes 423 households with information on water sources, infrastructure conditions, seasonal availability, and demographic indicators relevant to water access and decision-making.<\/p><p>Explore the data on a curated website: <a href=\"https://openwashdata.github.io/waterconsumersurvey/\">https://openwashdata.github.io/waterconsumersurvey/<\/a><\/p>",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Mhango, Emmanuel",
+      "orcid": "0000-0003-3197-6244"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "version": "0.0.0.9000",
+  "communities": [
+    {
+      "identifier": "openwashdata"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/openwashdata/waterconsumersurvey",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://openwashdata.github.io/waterconsumersurvey/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}

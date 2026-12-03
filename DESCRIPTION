@@ -1,5 +1,5 @@
 Package: waterconsumersurvey
-Title: Household Water Point Satisfaction Survey Data, Zomba and Mangochi - 2021
+Title: 2021 Household Water Point Satisfaction Survey - Zomba & Mangochi
 Version: 0.0.0.9000
 Authors@R: c(
     person("Emmanuel", "Mhango", , "emmanuellmhango@gmail.com", role = c("aut", "cre"),
@@ -35,7 +35,8 @@ LazyData: true
 Language: en-GB
 Config/Needs/website: rmarkdown, brand.yml
 Date: 2025-07-16
-URL: https://github.com/openwashdata/waterconsumersurvey
+URL: https://github.com/openwashdata/waterconsumersurvey,
+    https://openwashdata.github.io/waterconsumersurvey
 BugReports: https://github.com/openwashdata/waterconsumersurvey/issues
 Config/washr/funding: This project was funded by the [Open Research Data Program of the ETH Board](https://ethrat.ch/en/eth-domain/open-research-data/).
 Config/washr/analytics-domain: openwashdata.github.io
