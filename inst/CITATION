@@ -9,4 +9,5 @@ bibentry(bibtype = "Misc",
          year = "2025",
          url = "https://openwashdata.github.io/waterconsumersurvey",
          abstract = "Provides household-level survey data on water access, reliability, and user satisfaction from Zomba and Mangochi Districts in Malawi. Collected in September 2021 using GPS-enabled devices, the dataset includes 423 households with information on water sources, infrastructure conditions, seasonal availability, and demographic indicators relevant to water access and decision-making.",
+         keywords = "WASH,water access,water satisfaction,household survey,Malawi,Zomba,Mangochi",
          version = "0.0.0.9000")
