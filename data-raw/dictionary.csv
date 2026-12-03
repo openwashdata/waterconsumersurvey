@@ -1,6 +1,7 @@
 directory,file_name,variable_name,variable_type,description
 data/,waterconsumersurvey.rda,submitted_on,character,Date the survey response was submitted.
 data/,waterconsumersurvey.rda,well_being_analysis,character,"Categorization of household well being (e.g., poor, moderate, better off)."
+data/,waterconsumersurvey.rda,district,character,district of where survey took place
 data/,waterconsumersurvey.rda,household_id,numeric,Unique identifier for the household in the survey.
 data/,waterconsumersurvey.rda,respondent_gender,character,gender of the respondent (male or female)
 data/,waterconsumersurvey.rda,main_income_source,character,"Primary source of household income (e.g., farming, business, salary)."

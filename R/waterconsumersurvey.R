@@ -4,26 +4,14 @@
 #' The survey aimed to assess household water access, satisfaction with water services, and community-level water infrastructure 
 #' conditions. Data was collected using GPS-enabled devices, allowing spatial mapping of responses.
 #' 
-#' @format A tibble with 423 rows and 41 variables
+#' @format A tibble with 423 rows and 29 variables
 #' \describe{
 #'   \item{submitted_on}{Date the survey response was submitted.}
-#'   \item{latitude}{GPS latitude of the household location.}
-#'   \item{longitude}{GPS longitude of the household location.}
-#'   \item{gps_method}{Method used to collect the GPS coordinates (e.g., phone, GPS device).}
-#'   \item{district}{Name of the district where the household is located.}
-#'   \item{traditional_authority}{Name of the traditional authority overseeing the area.}
-#'   \item{group_village_headman}{Name of the group village headman in the household's locality.}
-#'   \item{village}{Name of the specific village where the household is located.}
 #'   \item{well_being_analysis}{Categorization of household well being (e.g., poor, moderate, better off).}
+#'   \item{district}{district of where survey took place}
 #'   \item{household_id}{Unique identifier for the household in the survey.}
-#'   \item{respondent_gender}{Gender of the person responding to the survey.}
-#'   \item{attended_school}{Indicates whether the respondent has ever attended school.}
-#'   \item{highest_education_qualification}{Highest level of education completed by the respondent.}
-#'   \item{marital_status}{Current marital status of the respondent.}
-#'   \item{religion}{Religious affiliation of the respondent.}
+#'   \item{respondent_gender}{gender of the respondent (male or female)}
 #'   \item{main_income_source}{Primary source of household income (e.g., farming, business, salary).}
-#'   \item{monthly_family_income}{Approximate total family income per month (in local currency).}
-#'   \item{household_size}{Total number of people living in the household.}
 #'   \item{main_water_source}{Primary source of water for the household (e.g., borehole, tap, river).}
 #'   \item{waterpoint_functional_status}{Functional status of the households main water point.}
 #'   \item{nonfunctional_reason}{Reason why the water point is non functional, if applicable.}

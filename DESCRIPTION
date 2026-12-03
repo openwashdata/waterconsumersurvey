@@ -1,5 +1,5 @@
 Package: waterconsumersurvey
-Title: Household Water Point Satisfaction Survey Data from Malawi
+Title: Household Water Point Satisfaction Survey Data, Zomba and Mangochi - 2021
 Version: 0.0.0.9000
 Authors@R: c(
     person("Emmanuel", "Mhango", , "emmanuellmhango@gmail.com", role = c("aut", "cre"),
@@ -28,7 +28,7 @@ Description: Provides household-level survey data on water access, reliability, 
 License: CC BY 4.0
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.3.2
+RoxygenNote: 7.3.3
 Depends: 
     R (>= 3.5)
 LazyData: true
