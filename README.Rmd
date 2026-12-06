@@ -36,14 +36,19 @@ This dataset captures household-level information on water access,
 reliability, and user satisfaction across selected communities in Zomba and Mangochi
 Districts in Malawi. The data was collected on September 20, 2021, using
 mWater, a mobile-based data collection platform. Enumerators visited
-households to gather geo-referenced responses through structured digital
-surveys, ensuring high-quality and spatially traceable data.
+households and recorded the responses through structured digital
+surveys.
+
+To protect the households that took part, the published data hold no
+household locations, no place names below the district and no household
+characteristics. The raw file in `data-raw/` is the reduced one: these
+columns were taken out before it was added to the repository.
 
 The survey focused on understanding the condition and accessibility of
 household water sources, user satisfaction with water services, seasonal
 availability, and the economic aspects of water usage. It also gathered
-insights into household well-being and demographics relevant to water
-access and decision-making.
+insights into household well-being relevant to water access and
+decision-making.
 
 **Potential Use Cases**
 
@@ -85,7 +90,6 @@ library(readr)
 library(stringr)
 library(gt)
 library(kableExtra)
-library(fmsb)
 ```
 
 Alternatively, you can download the individual datasets as a CSV or XLSX
@@ -180,7 +184,7 @@ ggplot(status_district, aes(x = district, y = count, fill = waterpoint_functiona
 # Step 1: Filter households reporting seasonal water shortage
 shortage_data <- waterconsumersurvey %>%
   filter(seasonal_water_shortage == "Yes" & !is.na(shortage_months)) %>%
-  select(household_id, shortage_months)
+  select(shortage_months)
 
 # Step 2: Split shortage_months into separate rows per household
 shortage_expanded <- shortage_data %>%

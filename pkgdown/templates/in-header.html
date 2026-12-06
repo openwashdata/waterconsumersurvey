@@ -6,10 +6,10 @@
   "@type": "Dataset",
   "name": "Household Water Point Satisfaction Survey Data from Malawi",
   "alternateName": "waterconsumersurvey",
-  "description": "Provides household-level survey data on water access, reliability, and user satisfaction from Zomba and Mangochi Districts in Malawi. Collected in September 2021 using GPS-enabled devices, the dataset includes 423 households with information on water sources, infrastructure conditions, seasonal availability, and demographic indicators relevant to water access and decision-making.",
-  "version": "0.0.0.9000",
+  "description": "Provides household-level survey data on water access, reliability, and user satisfaction from Zomba and Mangochi Districts in Malawi. Collected in September 2021, the dataset includes 423 households with information on water sources, infrastructure conditions, seasonal availability, tariffs and satisfaction with the water service. Household locations and household characteristics are not part of the published data.",
+  "version": "2.0.0",
   "url": "https://github.com/openwashdata/waterconsumersurvey",
-  "datePublished": "2025-07-16",
+  "datePublished": "2026-12-09",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "isAccessibleForFree": true,
   "creator": [
@@ -32,7 +32,22 @@
   "publisher": {
     "@type": "Organization",
     "name": "openwashdata",
-    "url": "https://openwashdata.org"
+    "url": "https://openwashdata.org",
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "Global Health Engineering",
+      "url": "https://ghe.ethz.ch/",
+      "parentOrganization": {
+        "@type": "Organization",
+        "@id": "https://ror.org/03zqk4w67",
+        "name": "Institute of Design, Materials and Fabrication",
+        "parentOrganization": {
+          "@type": "Organization",
+          "@id": "https://ror.org/05a28rw58",
+          "name": "ETH Zurich"
+        }
+      }
+    }
   },
   "includedInDataCatalog": {
     "@type": "DataCatalog",
@@ -47,38 +62,8 @@
     },
     {
       "@type": "PropertyValue",
-      "name": "latitude",
-      "description": "GPS latitude of the household location."
-    },
-    {
-      "@type": "PropertyValue",
-      "name": "longitude",
-      "description": "GPS longitude of the household location."
-    },
-    {
-      "@type": "PropertyValue",
-      "name": "gps_method",
-      "description": "Method used to collect the GPS coordinates (e.g., phone, GPS device)."
-    },
-    {
-      "@type": "PropertyValue",
       "name": "district",
       "description": "Name of the district where the household is located."
-    },
-    {
-      "@type": "PropertyValue",
-      "name": "traditional_authority",
-      "description": "Name of the traditional authority overseeing the area."
-    },
-    {
-      "@type": "PropertyValue",
-      "name": "group_village_headman",
-      "description": "Name of the group village headman in the household's locality."
-    },
-    {
-      "@type": "PropertyValue",
-      "name": "village",
-      "description": "Name of the specific village where the household is located."
     },
     {
       "@type": "PropertyValue",
@@ -87,48 +72,13 @@
     },
     {
       "@type": "PropertyValue",
-      "name": "household_id",
-      "description": "Unique identifier for the household in the survey."
-    },
-    {
-      "@type": "PropertyValue",
       "name": "respondent_gender",
       "description": "Gender of the person responding to the survey."
     },
     {
       "@type": "PropertyValue",
-      "name": "attended_school",
-      "description": "Indicates whether the respondent has ever attended school."
-    },
-    {
-      "@type": "PropertyValue",
-      "name": "highest_education_qualification",
-      "description": "Highest level of education completed by the respondent."
-    },
-    {
-      "@type": "PropertyValue",
-      "name": "marital_status",
-      "description": "Current marital status of the respondent."
-    },
-    {
-      "@type": "PropertyValue",
-      "name": "religion",
-      "description": "Religious affiliation of the respondent."
-    },
-    {
-      "@type": "PropertyValue",
       "name": "main_income_source",
       "description": "Primary source of household income (e.g., farming, business, salary)."
-    },
-    {
-      "@type": "PropertyValue",
-      "name": "monthly_family_income",
-      "description": "Approximate total family income per month (in local currency)."
-    },
-    {
-      "@type": "PropertyValue",
-      "name": "household_size",
-      "description": "Total number of people living in the household."
     },
     {
       "@type": "PropertyValue",
@@ -251,13 +201,13 @@
       "@type": "DataDownload",
       "name": "waterconsumersurvey.csv",
       "encodingFormat": "text/csv",
-      "contentUrl": "https://raw.githubusercontent.com/openwashdata/waterconsumersurvey/main/inst/extdata/waterconsumersurvey.csv"
+      "contentUrl": "https://raw.githubusercontent.com/openwashdata/waterconsumersurvey/v2.0.0/inst/extdata/waterconsumersurvey.csv"
     },
     {
       "@type": "DataDownload",
       "name": "waterconsumersurvey.xlsx",
       "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-      "contentUrl": "https://raw.githubusercontent.com/openwashdata/waterconsumersurvey/main/inst/extdata/waterconsumersurvey.xlsx"
+      "contentUrl": "https://raw.githubusercontent.com/openwashdata/waterconsumersurvey/v2.0.0/inst/extdata/waterconsumersurvey.xlsx"
     }
   ]
 }

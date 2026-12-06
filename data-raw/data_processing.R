@@ -12,7 +12,6 @@ library(readxl)
 library(openxlsx)
 library(lubridate)
 library(ggplot2)
-library(fmsb)
 
 # Load Data --------------------------------------------------------------------
 # Load the necessary data from a CSV file
@@ -23,9 +22,21 @@ data_in <- readr::read_csv("data-raw/water consumer survey.csv")
 #   clean_names()
 
 # Tidy data --------------------------------------------------------------------
-# Remove rows where the 'latitude' column contains NULL (NA) values
+# Data protection (version 2.0.0): the published data hold no household
+# locations, no place names below the district, no household characteristics
+# and no household number. The raw file in this repository is the reduced one:
+# these columns were taken out before it was added. The step below keeps the
+# reduction in code, so a raw file that still carries them gives the same
+# result.
+personal_columns <- c(
+  "latitude", "longitude", "gps_method",
+  "traditional_authority", "group_village_headman", "village",
+  "attended_school", "highest_education_qualification", "marital_status",
+  "religion", "monthly_family_income", "household_size",
+  "household_id"
+)
 data_in <- data_in %>%
-  filter(!is.na(latitude))
+  select(-any_of(personal_columns))
 
 
 # Function to check for non-UTF-8 characters in character columns
